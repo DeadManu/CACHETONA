@@ -1,0 +1,10 @@
+{
+  "name": "galeria-vertical-recuerdos",
+  "version": "1.0.0",
+  "description": "Galería vertical de fotos con fondo de estrellas.",
+  "scripts": {
+    "start": "echo 'Proyecto estático: usar Vercel o un servidor local para visualizarlo'"
+  },
+  "keywords": [],
+  "license": "ISC"
+}
